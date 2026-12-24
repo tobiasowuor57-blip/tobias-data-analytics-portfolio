@@ -1,1 +1,8 @@
-This folder contains my Microsoft Excel projects, including inventory management, data cleaning, dashboards and automation.
+# Excel Projects
+
+This folder contains my Microsoft Excel projects, including:
+
+- Inventory Management System
+- Research Data Quality Dashboard
+- Data Cleaning and Analysis
+- Excel Automation
